@@ -24,7 +24,7 @@
 
 <main class="doc">
 <h1>Opening Hand privacy policy</h1>
-<p class="muted">Last updated: 26 November 2026</p>
+<p class="muted">Last updated: 6 December 2026</p>
 
 <p>Opening Hand is a Pokémon TCG deck simulator and match journal for Android. This page says what data the app handles, where it goes, and what you can do about it. The short version: without an Account, everything stays on your phone. With an Account, your Decks, Matches and Tags are also stored online so they're safe and the same on every phone you use, and you can have a Profile and Friends, chat with them and make Groups. There are no ads, no analytics and no tracking, and your data is never sold.</p>
 
@@ -33,12 +33,15 @@
 
 <h2>Without an Account</h2>
 <p>Your Decks, Matches, Games, Tags and card notes are stored only in the app on your phone. Nothing is sent to us.</p>
-<p>The app does connect to the internet for two things, which don't include anything you logged:</p>
+<p>The app does connect to the internet for a few things, which don't include anything you logged:</p>
 <ul>
 <li><strong>Card data.</strong> Once a day it downloads the list of cards and archetypes from GitHub (<code>raw.githubusercontent.com</code>).</li>
+<li><strong>Limitless links.</strong> When you open or paste a link to a deck list on Limitless, the app loads that list from <code>limitlesstcg.com</code>. Like any website, Limitless then sees your phone's internet (IP) address and the list asked for; the app sends nothing else about you. When you export a deck to the Limitless builder, its cards are in the link that opens in your browser.</li>
+<li><strong>Tournaments.</strong> The Tournaments tab gets Limitless Tournaments from our server: which Tournaments, filters and searches you look at, without anything about you. Organizers you follow are kept on your phone. See <a href="#tournaments">Tournaments</a>.</li>
 <li><strong>Card images.</strong> When you search for cards it loads their pictures from <code>images.pokemontcg.io</code> and <code>images.scrydex.com</code>.</li>
 </ul>
 <p>Like any website, these services see your phone's IP address when the app downloads from them.</p>
+<p><strong>Battle logs.</strong> When you import a TCG Live battle log, it's read on your phone and not kept; your opponent's name in it isn't saved. What you save is a Match like any other, with a fingerprint of the log (a code the log can't be read from) so the same log isn't logged twice. With an Account, the Match and its fingerprint sync. Your TCG Live names stay on your phone.</p>
 <p>If backup is turned on in your phone's settings, Android also backs up the app's data to your Google account. That's between you and Google; see Google's privacy policy.</p>
 
 <h2>With an Account</h2>
@@ -48,7 +51,8 @@
 <li><strong>Your Username</strong>, shown in the app instead of your email.</li>
 <li><strong>Your password</strong>, if you set one, stored only in scrambled form (hashed); nobody can read it, including us.</li>
 <li><strong>Two-factor login</strong>, if you turn it on: the key your authenticator app shares with us, needed to check its codes, and your recovery codes, stored only hashed.</li>
-<li><strong>What you log in the app</strong>: Decks and their lists, Matches, Games, Tags, Card Tags and your answers about unknown cards, so they sync between your phones.</li>
+<li><strong>What you log in the app</strong>: Decks and their lists, Matches, Games, Tags, Card Tags and your answers about unknown cards, so they sync between your phones. For an Event Day from a Limitless Tournament, that includes which Tournament it was and which round each Match was.</li>
+<li><strong>Limitless</strong>, if you link it: your Limitless username, when you linked it, whether it shows on your Profile, and the organizers you follow. See <a href="#tournaments">Tournaments</a>.</li>
 <li><strong>Your Profile</strong>, if you fill it in: a photo, a Bio, a favourite card, a Deck to show, a favourite Energy type, the year you started playing, and who may see it; and Profiles you reported. See <a href="#profiles">Profiles</a>.</li>
 <li><strong>Friends</strong>: who your Friends are, the Friend Requests you sent and received, who you blocked, and what you chose to show your Friends. See <a href="#friends-and-chats">Friends and Chats</a>.</li>
 <li><strong>Chats</strong>: the Messages, Decks, GIFs, stickers, cards, photos and voice messages you send and receive, your Reactions and Replies to Messages, the Messages pinned in a Chat and who pinned them, which Messages each of you has read, and Messages you reported.</li>
@@ -72,6 +76,7 @@
 <li><strong>Pins and search.</strong> In a Chat, Messages can be pinned so they show at the top: in a direct Chat by both of you, in a Group by the Owner and Admins. The others see who pinned it. Searching a Chat happens on our server; what you type isn't kept.</li>
 <li><strong>GIFs, stickers and cards.</strong> A GIF or sticker you send is stored as GIPHY's address for it and its title; a card is stored as its name, set, number and the address of its picture. See <a href="#gifs">GIFs and stickers</a>.</li>
 <li><strong>Mentions.</strong> In a Group, writing @ and a member's Username mentions them; the server notes who was mentioned, to notify them.</li>
+<li><strong>Event Days you send.</strong> When you send an Event Day to a chat, the people in it see its name, date, Decks, results and, when the day is over, your opponents' decks (earlier if you choose). Your note, win rate and deck list go along only if you tick them. While it's live it updates after each round, until you submit the day or stop it. Your Match notes and the times you played are never sent.</li>
 <li><strong>Typing.</strong> While you're both in a Chat, your Friend sees when you're typing. This goes straight to their phone and isn't stored.</li>
 <li><strong>Reports.</strong> If someone reports one of your Messages, we keep a copy of it (with the GIF, card, photos or voice message, and any earlier versions of an edited text), with who sent and reported it and why, so we can look at it and act on it, for example by deleting an Account that harasses others. You're not told who reported it.</li>
 <li><strong>Blocking.</strong> When you block someone, they can't find you or send you Messages, their Requests don't reach you, and they aren't told.</li>
@@ -80,6 +85,15 @@
 <h2 id="gifs">GIFs and stickers</h2>
 <p>The GIFs and stickers in Chats come from <strong>GIPHY</strong> (GIPHY, Inc., USA, part of Shutterstock). When you search for one, the words you type go to our server, which asks GIPHY; GIPHY gets <strong>only those words</strong>, never your Username, Account or any ID. Searches for words on our blocked list aren't sent at all. Results are rated G.</p>
 <p>The GIFs and stickers themselves load straight from GIPHY's servers to your phone, when you search and when one is in a Chat you open. Like any website, GIPHY's servers then see your phone's internet (IP) address and the GIF asked for; the app sends them nothing else. See <a href="https://giphy.com/privacy">GIPHY's privacy policy</a>. Cards in Chats load their pictures from the card image sites, as elsewhere in the app.</p>
+
+<h2 id="tournaments">Tournaments</h2>
+<p>The Tournaments tab shows <strong>Limitless</strong> Tournaments (<code>play.limitlesstcg.com</code>, run by Limitless TCG). Opening Hand isn't part of Limitless.</p>
+<ul>
+<li><strong>What our server keeps from Limitless.</strong> Our server reads Limitless's public pages and its API, and keeps a copy: the details and final standings of every finished Pokémon Tournament since the start of the season, and the registrations and pairings of upcoming and running ones that a linked player is in. That's what Limitless shows anyone: players' Limitless names, their placing, record, deck and decklist. It's kept to show Tournaments and to find yours. If you'd like your name taken out of our copy, email us.</li>
+<li><strong>Linking Limitless.</strong> With an Account you can link your Limitless username, so the app finds your Tournaments, rounds and results in that copy. We store the username, not a Limitless login, and Limitless can't confirm it's you: the app shows your recent Tournaments and asks "Is this you?". Your linked username is only on your Profile if you turn on <em>Show on my Profile</em> (off at first). <em>Unlink</em> deletes it. Organizers you follow are stored with your Account, so they're on every phone.</li>
+<li><strong>Your rounds in your Journal.</strong> When you start an Event Day from a Tournament, the app fills it with your rounds: opponents' Limitless names, results and decks. These are saved as your Matches, like ones you logged yourself.</li>
+<li><strong>The Limitless page in the app.</strong> Registering, changing your list, dropping and reporting a result happen on Limitless's own page, shown inside the app. You log in to Limitless there: what you type goes straight to Limitless, and Opening Hand never sees or keeps your Limitless password. The app only puts your deck list in the page's decklist box, and on your clipboard. Limitless's cookies (keeping you logged in there) stay in the app until you log out of Opening Hand on that phone, which forgets them. Links to other sites open in your browser. What you do on that page is between you and Limitless; see <a href="https://limitlesstcg.com/privacy">Limitless's privacy policy</a>.</li>
+</ul>
 
 <h2 id="groups">Groups</h2>
 <ul>
@@ -110,13 +124,14 @@
 <p>Emails to <code>contact@openinghand.app</code> are forwarded by <strong>Cloudflare</strong> to our inbox, without being stored by Cloudflare.</p>
 
 <h2>How long we keep it</h2>
-<p>As long as you have an Account. When you delete your Account, it's deleted 7 days later, together with everything in it, including your Profile and its photo, your Friends and your Chats with them (for both of you), and your Messages and Answers in Groups. Meetups you planned stay in their Group, without your name. You leave your Groups; a Group you're the last member of is deleted, and one you own goes to another member. You can cancel during those 7 days. Our provider may keep technical logs for a short time after that. Your old Username stays reserved for 90 days so nobody else can pretend to be you.</p>
+<p>As long as you have an Account. When you delete your Account, it's deleted 7 days later, together with everything in it, including your Profile and its photo, your linked Limitless username, your Friends and your Chats with them (for both of you), and your Messages and Answers in Groups. Meetups you planned stay in their Group, without your name. You leave your Groups; a Group you're the last member of is deleted, and one you own goes to another member. You can cancel during those 7 days. Our provider may keep technical logs for a short time after that. Your old Username stays reserved for 90 days so nobody else can pretend to be you.</p>
 <ul>
 <li><strong>Messages</strong> stay until the sender deletes them, or until one of you deletes their Account. A deleted Message is wiped from the server at once, with its Reactions, its photos or voice message, and the earlier versions of an edited text; only a reported copy stays (see Reports). A photo or voice message that was uploaded but never sent is deleted within a day. Your Reactions stay until you take them back, the Message is deleted, or your Account is.</li>
 <li><strong>Groups</strong> stay until the Owner deletes them, or their last member leaves; then their chat, Messages, photo, Meetups and Invites are deleted. Group Invites stay until they're answered or cancelled. A Group Photo that's replaced or removed is deleted within a day.</li>
 <li><strong>Meetups</strong> stay with their Group, also after they took place, until the member who made it, the Owner or an Admin deletes one; then its Answers go too. When you leave a Group, your Answers to its upcoming Meetups are deleted; those to past Meetups stay under your Username, like your Messages.</li>
 <li><strong>Your Profile</strong> stays until you change or clear it, or delete your Account. A Profile Photo that's replaced or removed is deleted within a day.</li>
 <li><strong>Reports</strong>, of Messages (with their photos or voice message; a reported Meetup with a copy of its title, place and note), of Group Photos and of Profiles (a copy of the photo and Bio), are kept for 1 year, also when the Message, photo, Profile, Group or Account is deleted, so we can act on repeated harassment. Then they're deleted.</li>
+<li><strong>Your linked Limitless username</strong> stays until you unlink it or delete your Account. <strong>Our copy of Limitless Tournaments</strong> is public data and has no end date; a name is taken out when you ask us. Pages our server read from Limitless are kept for a day, those of finished Tournaments for 60 days.</li>
 <li><strong>When you were last online</strong>: only the last time, and only while showing it is on. Turning it off deletes it.</li>
 <li><strong>Notifications</strong> waiting to be delivered are deleted after a day. Your phone's notification address is deleted when you log out on that phone, or when Firebase says it's no longer in use.</li>
 </ul>
